@@ -1,0 +1,28 @@
+
+BER vs IBO at Es/N0 = 30 dB (EVA)
+
+MRC
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	1.540e-04	3.685e-02	3.372e-02	3.301e-02	3.349e-02	4.920e-02	
+4	1000	1.540e-04	1.489e-02	1.257e-02	1.215e-02	1.246e-02	2.538e-02	
+5	1000	1.540e-04	4.509e-03	3.220e-03	2.973e-03	3.137e-03	1.160e-02	
+6	1000	1.540e-04	1.157e-03	8.181e-04	7.213e-04	7.757e-04	5.209e-03	
+7	1000	1.540e-04	4.116e-04	3.672e-04	3.223e-04	3.555e-04	2.633e-03	
+8	1000	1.540e-04	2.467e-04	2.592e-04	2.427e-04	2.553e-04	1.631e-03	
+9	1000	1.540e-04	1.945e-04	2.204e-04	1.822e-04	2.174e-04	1.128e-03	
+10	1000	1.540e-04	1.649e-04	1.749e-04	1.975e-04	2.062e-04	8.998e-04	
+Required IBO for BER=1e-03: Original + PA 6.14 dB; SLM + PA 5.85 dB; PTS + PA 5.77 dB; Interleaving + PA 5.82 dB; CF + PA 9.53 dB; 
+Required IBO for BER=5e-04: Original + PA 6.81 dB; SLM + PA 6.61 dB; PTS + PA 6.45 dB; Interleaving + PA 6.56 dB; CF + PA NaN dB; 
+
+Block-LMMSE
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	4.799e-05	2.176e-02	1.905e-02	1.864e-02	1.905e-02	3.086e-02	
+4	1000	4.799e-05	8.599e-03	6.768e-03	6.508e-03	6.806e-03	1.502e-02	
+5	1000	4.799e-05	2.952e-03	2.012e-03	1.911e-03	1.987e-03	7.149e-03	
+6	1000	4.799e-05	9.540e-04	5.831e-04	5.678e-04	5.672e-04	3.563e-03	
+7	1000	4.799e-05	3.382e-04	2.148e-04	2.299e-04	2.037e-04	2.013e-03	
+8	1000	4.799e-05	1.557e-04	1.189e-04	1.278e-04	1.113e-04	1.285e-03	
+9	1000	4.799e-05	9.096e-05	7.254e-05	9.040e-05	7.589e-05	9.266e-04	
+10	1000	4.799e-05	6.808e-05	5.664e-05	7.813e-05	5.943e-05	7.469e-04	
+Required IBO for BER=1e-03: Original + PA 5.96 dB; SLM + PA 5.56 dB; PTS + PA 5.53 dB; Interleaving + PA 5.55 dB; CF + PA 8.77 dB; 
+Required IBO for BER=5e-04: Original + PA 6.62 dB; SLM + PA 6.15 dB; PTS + PA 6.14 dB; Interleaving + PA 6.12 dB; CF + PA NaN dB; 

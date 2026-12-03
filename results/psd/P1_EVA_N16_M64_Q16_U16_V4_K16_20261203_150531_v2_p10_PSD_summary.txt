@@ -1,0 +1,8 @@
+
+ACLR (dB, mean of both adjacent channels), 2000 frames, L_os=4, Rapp p=10, elapsed 26 s
+Technique       IBO=3      IBO=5      IBO=7      IBO=9   
+Original          -24.18     -29.47     -37.59     -50.17
+SLM               -24.39     -30.14     -40.36     -63.41
+PTS               -24.43     -30.29     -41.12     -66.38
+Interleaving      -24.40     -30.16     -40.40     -63.50
+CF                -25.25     -33.75     -58.46     -97.50
