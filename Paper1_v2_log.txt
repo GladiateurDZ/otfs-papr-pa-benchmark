@@ -1,0 +1,131 @@
+=== Paper-1 benchmark (quick) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_145952_quick ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 4 workers.
+
+PAPR CCDF, 1000 frames, L_os=4 (Nyquist in brackets), elapsed 88 s
+Technique     SIbits     mean      @1e-01      @1e-02
+Original           0     9.54 10.38(9.79) 11.21(10.71)
+SLM                4     8.57  8.88(8.71)  9.07(8.99)
+PTS                6     8.38  8.64(8.49)  8.84(8.70)
+Interleaving       4     8.59  8.86(8.72)  9.07(8.98)
+CF                 0     6.63  6.74(6.65)  6.85(6.78)
+SNR 15 dB,    8 frames | MRC: 3.29e-02 7.15e-02 6.86e-02 7.51e-02 7.14e-02 8.30e-02  | LMMSE: 4.85e-02 7.85e-02 7.89e-02 8.15e-02 7.95e-02 8.83e-02  | 5 s
+SNR 40 dB,    8 frames | MRC: 0.00e+00 1.92e-03 1.71e-03 8.02e-04 1.33e-03 6.84e-03  | LMMSE: 0.00e+00 2.79e-04 4.53e-04 6.98e-05 2.79e-04 2.96e-03  | 8 s
+=== Paper-1 benchmark (ccdf) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_150206_v2 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+
+PAPR CCDF, 20000 frames, L_os=4 (Nyquist in brackets), elapsed 132 s
+Technique     SIbits     mean      @1e-01      @1e-02      @1e-03
+Original           0     9.52 10.34(9.80) 11.20(10.69) 11.90(11.36)
+SLM                4     8.58  8.87(8.71)  9.09(8.98)  9.25(9.15)
+PTS                6     8.39  8.65(8.52)  8.87(8.76)  9.05(8.95)
+Interleaving       4     8.58  8.86(8.72)  9.09(8.97)  9.24(9.15)
+CF                 0     6.64  6.74(6.65)  6.85(6.77)  6.93(6.85)
+=== Paper-1 benchmark (psd) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_150425_v2_p2 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+
+ACLR (dB, mean of both adjacent channels), 2000 frames, L_os=4, Rapp p=2, elapsed 27 s
+Technique       IBO=3      IBO=5      IBO=7      IBO=9   
+Original          -24.16     -27.80     -32.38     -37.94
+SLM               -24.33     -28.12     -32.94     -38.85
+PTS               -24.37     -28.19     -33.06     -39.03
+Interleaving      -24.34     -28.13     -32.96     -38.87
+CF                -24.97     -29.26     -34.77     -41.38
+=== Paper-1 benchmark (psd) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_150459_v2_p3 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+
+ACLR (dB, mean of both adjacent channels), 2000 frames, L_os=4, Rapp p=3, elapsed 26 s
+Technique       IBO=3      IBO=5      IBO=7      IBO=9   
+Original          -24.35     -28.74     -34.67     -42.41
+SLM               -24.55     -29.20     -35.70     -44.45
+PTS               -24.59     -29.30     -35.92     -44.84
+Interleaving      -24.56     -29.21     -35.72     -44.48
+CF                -25.33     -30.99     -39.23     -49.68
+=== Paper-1 benchmark (psd) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_150531_v2_p10 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+
+ACLR (dB, mean of both adjacent channels), 2000 frames, L_os=4, Rapp p=10, elapsed 26 s
+Technique       IBO=3      IBO=5      IBO=7      IBO=9   
+Original          -24.18     -29.47     -37.59     -50.17
+SLM               -24.39     -30.14     -40.36     -63.41
+PTS               -24.43     -30.29     -41.12     -66.38
+Interleaving      -24.40     -30.16     -40.40     -63.50
+CF                -25.25     -33.75     -58.46     -97.50
+=== Paper-1 benchmark (ibo) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_150602_v2_p2 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+IBO  3.0 dB, 1000 frames | MRC: 1.54e-04 3.68e-02 3.37e-02 3.30e-02 3.35e-02 4.92e-02  | LMMSE: 4.80e-05 2.18e-02 1.90e-02 1.86e-02 1.91e-02 3.09e-02  | 243 s
+IBO  4.0 dB, 1000 frames | MRC: 1.54e-04 1.49e-02 1.26e-02 1.22e-02 1.25e-02 2.54e-02  | LMMSE: 4.80e-05 8.60e-03 6.77e-03 6.51e-03 6.81e-03 1.50e-02  | 488 s
+IBO  5.0 dB, 1000 frames | MRC: 1.54e-04 4.51e-03 3.22e-03 2.97e-03 3.14e-03 1.16e-02  | LMMSE: 4.80e-05 2.95e-03 2.01e-03 1.91e-03 1.99e-03 7.15e-03  | 722 s
+IBO  6.0 dB, 1000 frames | MRC: 1.54e-04 1.16e-03 8.18e-04 7.21e-04 7.76e-04 5.21e-03  | LMMSE: 4.80e-05 9.54e-04 5.83e-04 5.68e-04 5.67e-04 3.56e-03  | 950 s
+IBO  7.0 dB, 1000 frames | MRC: 1.54e-04 4.12e-04 3.67e-04 3.22e-04 3.55e-04 2.63e-03  | LMMSE: 4.80e-05 3.38e-04 2.15e-04 2.30e-04 2.04e-04 2.01e-03  | 1173 s
+IBO  8.0 dB, 1000 frames | MRC: 1.54e-04 2.47e-04 2.59e-04 2.43e-04 2.55e-04 1.63e-03  | LMMSE: 4.80e-05 1.56e-04 1.19e-04 1.28e-04 1.11e-04 1.28e-03  | 1387 s
+IBO  9.0 dB, 1000 frames | MRC: 1.54e-04 1.94e-04 2.20e-04 1.82e-04 2.17e-04 1.13e-03  | LMMSE: 4.80e-05 9.10e-05 7.25e-05 9.04e-05 7.59e-05 9.27e-04  | 1600 s
+IBO 10.0 dB, 1000 frames | MRC: 1.54e-04 1.65e-04 1.75e-04 1.98e-04 2.06e-04 9.00e-04  | LMMSE: 4.80e-05 6.81e-05 5.66e-05 7.81e-05 5.94e-05 7.47e-04  | 1856 s
+
+BER vs IBO at Es/N0 = 30 dB (EVA)
+
+MRC
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	1.540e-04	3.685e-02	3.372e-02	3.301e-02	3.349e-02	4.920e-02	
+4	1000	1.540e-04	1.489e-02	1.257e-02	1.215e-02	1.246e-02	2.538e-02	
+5	1000	1.540e-04	4.509e-03	3.220e-03	2.973e-03	3.137e-03	1.160e-02	
+6	1000	1.540e-04	1.157e-03	8.181e-04	7.213e-04	7.757e-04	5.209e-03	
+7	1000	1.540e-04	4.116e-04	3.672e-04	3.223e-04	3.555e-04	2.633e-03	
+8	1000	1.540e-04	2.467e-04	2.592e-04	2.427e-04	2.553e-04	1.631e-03	
+9	1000	1.540e-04	1.945e-04	2.204e-04	1.822e-04	2.174e-04	1.128e-03	
+10	1000	1.540e-04	1.649e-04	1.749e-04	1.975e-04	2.062e-04	8.998e-04	
+Required IBO for BER=1e-03: Original + PA 6.14 dB; SLM + PA 5.85 dB; PTS + PA 5.77 dB; Interleaving + PA 5.82 dB; CF + PA 9.53 dB; 
+Required IBO for BER=5e-04: Original + PA 6.81 dB; SLM + PA 6.61 dB; PTS + PA 6.45 dB; Interleaving + PA 6.56 dB; CF + PA NaN dB; 
+
+Block-LMMSE
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	4.799e-05	2.176e-02	1.905e-02	1.864e-02	1.905e-02	3.086e-02	
+4	1000	4.799e-05	8.599e-03	6.768e-03	6.508e-03	6.806e-03	1.502e-02	
+5	1000	4.799e-05	2.952e-03	2.012e-03	1.911e-03	1.987e-03	7.149e-03	
+6	1000	4.799e-05	9.540e-04	5.831e-04	5.678e-04	5.672e-04	3.563e-03	
+7	1000	4.799e-05	3.382e-04	2.148e-04	2.299e-04	2.037e-04	2.013e-03	
+8	1000	4.799e-05	1.557e-04	1.189e-04	1.278e-04	1.113e-04	1.285e-03	
+9	1000	4.799e-05	9.096e-05	7.254e-05	9.040e-05	7.589e-05	9.266e-04	
+10	1000	4.799e-05	6.808e-05	5.664e-05	7.813e-05	5.943e-05	7.469e-04	
+Required IBO for BER=1e-03: Original + PA 5.96 dB; SLM + PA 5.56 dB; PTS + PA 5.53 dB; Interleaving + PA 5.55 dB; CF + PA 8.77 dB; 
+Required IBO for BER=5e-04: Original + PA 6.62 dB; SLM + PA 6.15 dB; PTS + PA 6.14 dB; Interleaving + PA 6.12 dB; CF + PA NaN dB; 
+=== Paper-1 benchmark (ibo) : P1_EVA_N16_M64_Q16_U16_V4_K16_20261203_153721_v2_p10 ===
+N=16 M=64 (ZP 8) 16-QAM  df=30 kHz  EVA  v=500 km/h  kmax=0.99  U=16 V=4 W=4 K=16  L_os=4
+IBO  3.0 dB, 1000 frames | MRC: 1.54e-04 1.62e-02 1.32e-02 1.26e-02 1.31e-02 2.25e-02  | LMMSE: 4.80e-05 1.09e-02 8.51e-03 8.08e-03 8.46e-03 1.48e-02  | 237 s
+IBO  4.0 dB, 1000 frames | MRC: 1.54e-04 4.30e-03 2.64e-03 2.40e-03 2.52e-03 7.29e-03  | LMMSE: 4.80e-05 3.44e-03 2.09e-03 1.91e-03 2.03e-03 5.23e-03  | 465 s
+IBO  5.0 dB, 1000 frames | MRC: 1.54e-04 9.98e-04 4.29e-04 3.97e-04 4.36e-04 2.11e-03  | LMMSE: 4.80e-05 9.99e-04 4.11e-04 3.72e-04 4.02e-04 1.78e-03  | 686 s
+IBO  6.0 dB, 1000 frames | MRC: 1.54e-04 3.18e-04 2.04e-04 2.00e-04 1.88e-04 8.54e-04  | LMMSE: 4.80e-05 3.07e-04 1.05e-04 1.14e-04 1.05e-04 7.59e-04  | 902 s
+IBO  7.0 dB, 1000 frames | MRC: 1.54e-04 1.81e-04 1.78e-04 1.62e-04 1.82e-04 6.27e-04  | LMMSE: 4.80e-05 1.14e-04 4.85e-05 6.81e-05 5.86e-05 5.39e-04  | 1121 s
+IBO  8.0 dB, 1000 frames | MRC: 1.54e-04 1.40e-04 1.77e-04 1.55e-04 1.94e-04 5.96e-04  | LMMSE: 4.80e-05 5.89e-05 4.16e-05 6.14e-05 4.99e-05 5.08e-04  | 1341 s
+IBO  9.0 dB, 1000 frames | MRC: 1.54e-04 1.38e-04 1.86e-04 1.64e-04 1.90e-04 5.79e-04  | LMMSE: 4.80e-05 4.94e-05 3.91e-05 6.11e-05 4.88e-05 5.07e-04  | 1582 s
+IBO 10.0 dB, 1000 frames | MRC: 1.54e-04 1.47e-04 1.93e-04 1.64e-04 1.93e-04 5.78e-04  | LMMSE: 4.80e-05 4.80e-05 3.91e-05 6.11e-05 4.88e-05 5.07e-04  | 1849 s
+
+BER vs IBO at Es/N0 = 30 dB (EVA)
+
+MRC
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	1.540e-04	1.623e-02	1.321e-02	1.261e-02	1.314e-02	2.253e-02	
+4	1000	1.540e-04	4.302e-03	2.643e-03	2.397e-03	2.522e-03	7.289e-03	
+5	1000	1.540e-04	9.983e-04	4.291e-04	3.973e-04	4.364e-04	2.115e-03	
+6	1000	1.540e-04	3.178e-04	2.040e-04	1.998e-04	1.881e-04	8.544e-04	
+7	1000	1.540e-04	1.808e-04	1.780e-04	1.624e-04	1.816e-04	6.272e-04	
+8	1000	1.540e-04	1.395e-04	1.775e-04	1.546e-04	1.939e-04	5.963e-04	
+9	1000	1.540e-04	1.381e-04	1.864e-04	1.635e-04	1.903e-04	5.790e-04	
+10	1000	1.540e-04	1.473e-04	1.925e-04	1.643e-04	1.928e-04	5.778e-04	
+Required IBO for BER=1e-03: Original + PA 5.00 dB; SLM + PA 4.53 dB; PTS + PA 4.49 dB; Interleaving + PA 4.53 dB; CF + PA 5.83 dB; 
+Required IBO for BER=5e-04: Original + PA 5.60 dB; SLM + PA 4.92 dB; PTS + PA 4.87 dB; Interleaving + PA 4.92 dB; CF + PA NaN dB; 
+
+Block-LMMSE
+IBO	frames	Original, no PA	Original + PA	SLM + PA	PTS + PA	Interleaving + PA	CF + PA
+3	1000	4.799e-05	1.086e-02	8.513e-03	8.082e-03	8.461e-03	1.480e-02	
+4	1000	4.799e-05	3.443e-03	2.086e-03	1.915e-03	2.035e-03	5.234e-03	
+5	1000	4.799e-05	9.994e-04	4.110e-04	3.725e-04	4.021e-04	1.782e-03	
+6	1000	4.799e-05	3.075e-04	1.049e-04	1.144e-04	1.049e-04	7.589e-04	
+7	1000	4.799e-05	1.144e-04	4.855e-05	6.808e-05	5.859e-05	5.385e-04	
+8	1000	4.799e-05	5.887e-05	4.157e-05	6.138e-05	4.994e-05	5.081e-04	
+9	1000	4.799e-05	4.939e-05	3.906e-05	6.110e-05	4.883e-05	5.070e-04	
+10	1000	4.799e-05	4.799e-05	3.906e-05	6.110e-05	4.883e-05	5.070e-04	
+Required IBO for BER=1e-03: Original + PA 5.00 dB; SLM + PA 4.45 dB; PTS + PA 4.40 dB; Interleaving + PA 4.44 dB; CF + PA 5.68 dB; 
+Required IBO for BER=5e-04: Original + PA 5.59 dB; SLM + PA 4.88 dB; PTS + PA 4.82 dB; Interleaving + PA 4.87 dB; CF + PA NaN dB; 
+TOTAL 4108 s
